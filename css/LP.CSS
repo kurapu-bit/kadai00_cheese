@@ -1,0 +1,115 @@
+.wrap {
+    max-width: 1200px;
+    margin-top: 10px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+body {
+  /*  */
+  font-family: inherit;  /* 親タグのフォント設定を引き継ぎ(ブラウザごとの違いもここで解消) */
+  background: #fafafa;
+  color: #222222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(90deg, #ffe0b3, #ffd480);/* 90度方向のグラデーション*/
+  text-align: center;
+  padding: 5px 5px;
+}
+
+header h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1em;
+}
+
+main {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fafafa;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.question {
+  margin-bottom: 30px;
+}
+
+.question h2 {
+  font-size: 1.2em;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+input[type="radio"] {
+  margin-right: 10px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  background: #f4b400;
+  color: #fafafa;
+  border: none;
+  padding: 15px;
+  font-size: 1.1em;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e09e00;
+}
+
+.result {
+  display: none;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.result h3 {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+}
+
+.cheese-img {
+  width: 150px;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+.toplink{
+  text-align: center;
+}
+
+.toplink :hover{
+  color: #e09e00;
+}
+
+a{
+  color: inherit;       /* 親要素の文字色を引き継ぐ */
+  text-decoration: none; /* 下線を消す */
+}
+
+footer {
+    background: #707070;
+    color: #fafafa;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 16px;
+    margin-top: 140px;
+    margin-bottom: 20px;
+}

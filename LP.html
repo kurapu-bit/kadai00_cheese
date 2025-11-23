@@ -1,0 +1,115 @@
+    <!DOCTYPE html>
+    <html lang="ja">
+
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta http-equiv="X-UA-Compatible" content="ie=edge">
+      <title>チーズ好み診断ゲーム</title>
+      <link rel="stylesheet" href="css/reset.css">
+      <link rel="stylesheet" href="./css/LP.CSS">
+    </head>
+    <body>
+
+    <div class="wrap">
+      <header>
+        <h1>🧀 チーズ好み診断ゲーム 🧀 </h1>
+        <p>あなたにぴったりのチーズタイプを見つけよう！</p>
+      </header>
+
+      <main>
+        <form id="quizForm">
+          <div class="question">
+            <h2>Q1. チーズを食べるとき、どんな味が好き？</h2>
+            <label><input type="radio" name="q1" value="mild">まろやかで優しい味</label>
+            <label><input type="radio" name="q1" value="rich">コクと深みのある味</label>
+            <label><input type="radio" name="q1" value="strong">クセの強いチーズが好き</label>
+          </div>
+
+          <div class="question">
+            <h2>Q2. チーズを食べるシーンは？</h2>
+            <label><input type="radio" name="q2" value="snack">おやつや軽食に</label>
+            <label><input type="radio" name="q2" value="wine">ワインと一緒に</label>
+            <label><input type="radio" name="q2" value="cooking">料理のアクセントに</label>
+          </div>
+
+          <div class="question">
+            <h2>Q3. 食感の好みは？</h2>
+            <label><input type="radio" name="q3" value="soft">とろけるやわらかさ</label>
+            <label><input type="radio" name="q3" value="hard">しっかりした食感</label>
+            <label><input type="radio" name="q3" value="crumbly">ほろほろ崩れるタイプ</label>
+          </div>
+          <!-- クリックすると showResult() 関数が動く -->
+          <button type="button" onclick="showResult()">診断する！</button>
+        </form>
+
+        <div id="result" class="result">
+          <h3 id="resultTitle"></h3>
+          <p id="resultDesc"></p>
+          <img id="resultImg" class="cheese-img" src="" alt="">
+        </div>
+      </main>
+
+      <div class="toplink">
+      <a href="./index.html">Topページに戻る</a>
+    </div>
+
+      <footer>
+        <p>copyrights 2016 Cheese Academy Tokyo All Rights Reserved.</p>
+      </footer>
+
+      <script>
+      // 選択肢の中で “チェックされたもの” を取ってくる
+      function showResult() {
+        const q1 = document.querySelector('input[name="q1"]:checked'); //どれか1つ、選ばれている（checked）要素
+        const q2 = document.querySelector('input[name="q2"]:checked');
+        const q3 = document.querySelector('input[name="q3"]:checked');
+
+        // チェックされてなかったらアラート
+        if (!q1 || !q2 || !q3) {
+          alert("すべての質問に答えてください！");
+          return;
+        }
+        // 空の変数 type を作って、あとで条件によって中身（チーズ名）を入れ替える
+        let type = "";
+        if (q1.value === "mild" && q2.value === "snack") type = "モッツァレラ";
+        else if (q1.value === "rich" && q2.value === "wine") type = "カマンベール";
+        else if (q1.value === "strong" && q3.value === "crumbly") type = "ブルーチーズ";
+        else if (q2.value === "cooking" && q3.value === "hard") type = "パルミジャーノ";
+        else type = "チェダー";
+
+        const resultTitle = document.getElementById("resultTitle");  // HTML 内の特定の要素を１つだけ取得するための命令
+        const resultDesc = document.getElementById("resultDesc");
+        const resultImg = document.getElementById("resultImg");
+        const resultBox = document.getElementById("result");
+
+      const cheeseInfo = {
+        // やわらかくてマイルド → 優しい印象
+        "モッツァレラ": { desc: "やさしくて柔らかいあなたにぴったり。どんな人とも相性抜群！", img: "https://media.delishkitchen.tv/article/422/7z5j277rohw.jpeg?version=1754643480" },
+        
+        // クリーミーで奥深い → 落ち着いた印象
+        "カマンベール": { desc: "奥深く落ち着いた魅力を持つあなた。熟成された味わいが似合います。", img: "https://media.delishkitchen.tv/article/500/5m81nmdrfwm.jpeg?version=1613701043" },
+        
+        // 強い香りとクセ → 個性的な印象
+        "ブルーチーズ": { desc: "個性的で強い魅力を持つあなた。クセがあるほどハマるタイプ！", img: "https://media.delishkitchen.tv/article/1224/pkd7gfn6gab.jpeg?version=1640157965" },
+        
+        // 硬く熟成 → 努力家・職人気質の印象
+        "パルミジャーノ": { desc: "努力家で芯のあるあなた。時間と共に深みを増すチーズです。", img: "https://imgcp.aacdn.jp/img-a/800/auto/aa/gm/article/4/0/7/3/1/7/201803160235/800__IMG_2983s.jpg" },
+        
+        // 濃厚で親しみやすい → バランス型
+        "チェダー": { desc: "バランス感覚が抜群のあなた。濃厚だけど親しみやすい味が魅力。", img: "https://media.delishkitchen.tv/article/589/vml3n8as5ro.jpeg?version=1617675238" },
+        };
+
+        resultTitle.textContent = "あなたにぴったりのチーズは…「" + type + "」！";
+        resultDesc.textContent = cheeseInfo[type].desc;
+        resultImg.src = cheeseInfo[type].img;
+
+        resultBox.style.display = "block";
+        resultBox.scrollIntoView({ behavior: "smooth" });
+      }
+      </script>
+
+    </div>
+
+    </body>
+    </html>

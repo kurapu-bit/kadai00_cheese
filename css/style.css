@@ -1,0 +1,678 @@
+    /* ここから下に記載していく */
+
+    .wrap {
+        max-width: 1200px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    element {
+        cursor: url("img/images.jpg"), auto;
+    }
+
+
+    .header{
+        display: flex;/* Flexboxを有効にする */
+        justify-content: space-between;/* 要素を左右に振り分ける */
+        /* margin: 10px 0 10px 0px; */
+        align-items: center;/* 要素を垂直方向の中央に揃える */
+        width: 100%;
+        border: 1px solid #ddd; /* ここで枠線を設定 */
+    }
+
+    .headerlogo{
+        padding: 0px 0px 0px 50px;
+
+    }
+
+    .align{
+        width: 300px;
+    }
+
+    /* ナビゲーション① */
+    .main-menu li{
+        display: inline-block;
+        margin-left: 50px; /* ナビゲーション項目間の余白 */
+        font-size: 18px;
+    }
+
+    .main-menu {
+        list-style-type: none; /*リストのマーカー（・や数字）を非表示*/
+        /* margin: 40px 0 40px 0px; */
+        padding: 50px 50px 50px 0px;
+    }
+    .main-menu li a{
+        text-decoration: none; /* リンクの下線を消す */
+        color: #222222;
+        
+    }
+    nav{
+    text-align: right;
+    }
+
+
+    nav ul li a:hover{
+    color: #ffd61a;
+    }
+
+    /* ナビゲーション② */
+    /* .header{
+        display: flex;
+    }
+    .menu{
+        display: flex;
+        justify-content:right
+    }
+    .menu1,.menu2,.menu3,.menu4,.menu5{
+        display: block;
+        text-align: right;
+    } */
+
+    .top {
+        position: relative; /* その要素が本来いる場所 */
+    }
+
+    .toppicture {/* 結局あった方がいい */
+        display: flex;
+        justify-content: center; 
+    }
+
+    .aligncenter {
+        width: 100%;
+        height: auto;
+    }
+
+    .title {
+        color: #fafafa;
+        text-align: center; /* 要素を中心にするわけではなく、中のテキスト */
+        white-space: nowrap; /* 改行をさせない */
+        line-height: 80px;
+        position: absolute; /* 親要素に「position: relative;」がついていると、その親を基準に配置 */
+        /* 完全な中央配置（上下左右中央）のテクニック */
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        /* 余計な余白をなくして、中央位置がずれないように調整 */
+        margin: 0;
+        padding: 0;
+    }
+
+
+    .title1 {
+        font-weight: bold;
+        font-size: 48px;
+    }
+
+    .title2 {
+        font-size: 32px;
+    }
+
+    .About {
+        color: #222222;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .About1 {
+        font-weight: bold;
+        font-size: 24px;
+        color: #ffd61a;
+        padding: 60px 0 30px 0;
+    }
+
+    .About2 {
+        font-size: 18px;
+        padding-bottom: 60px;
+    }
+
+    .About3 {
+        font-size: 18px;
+        padding-bottom: 60px;
+    }
+
+    .About4 {
+        line-height: 1.7;
+        padding-bottom: 60px;
+    }
+
+    .About5 {
+        padding-bottom: 60px;
+    }
+
+    .About6 {
+        line-height: 1.7;
+        padding-bottom: 80px;
+    }
+
+    /* 子要素を横方向に中央揃えに（ここでいうとaligncenter1？） */
+    /* align-items: center;は、上下ど真ん中 */
+    .picture4 {
+        display: flex;
+        justify-content: center;
+        /* max-width: 100%;  /* 画像の幅を親要素の幅に合わせる */
+        /* object-fit: cover;  画像を親要素に合わせて切り取りつつ収める */
+    }
+
+    .aligncenter1 {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* .picture {
+        display: flex;
+        justify-content: center;
+    }  */
+
+
+
+    #Course {
+        color: #222222;
+        text-align: center;
+    }
+
+    .Course1 {
+        font-weight: bold;
+        font-size: 24px;
+        padding: 60px 0 30px 0;
+    }
+
+    .Course2 {
+        font-size: 16px;
+        line-height: 1.7;
+        padding-bottom: 60px;
+    }
+
+    .farm1 {
+        color: #222222;
+        display: flex;
+    }
+
+    .farm2,
+    .farm3 {
+        width: 50%;
+    }
+
+    .farm3 {
+        background-color: #fafafa;
+        /* padding: auto 0; */
+    }
+
+    .farm4 {
+        font-weight: bold;
+        font-size: 18px;
+        /* text-align: center; */
+        padding: 120px 0 40px 50px;
+    }
+
+    .farm5 {
+        line-height: 1.7;
+        padding: 0 150px 0 50px;
+        text-align: left;
+    }
+
+
+    /* 知識① */
+    .knowledge1 {
+        color: #222222;
+        display: flex;
+        justify-content: center;
+    } 
+
+
+    .knowledge2 {
+        background-color: #fafafa;
+        padding: auto 0;
+        width: 50%;
+    } 
+
+    .knowledge3 {
+        font-weight: bold;
+        font-size: 18px;
+        text-align: left;
+        padding: 120px 50px 40px 150px;
+    }
+
+    .knowledge4 {
+        line-height: 1.7;
+        padding: 0 100px 0 150px;
+    }
+
+    .knowledge5 {
+        width: 50%;    
+    }
+
+    .aligncenter2{
+        width: 600px;
+        height: auto;
+
+    }
+
+    /* 知識②検証（あえて反転） */
+    /* .knowledge1 {
+        color: #222222;
+        display: flex;
+        flex-direction: row-reverse;
+    }
+
+    .knowledge2,
+    .knowledge3 {
+        width: 50%;
+    }
+
+    .knowledge3 {
+        background-color: #fafafa;
+        /* padding: auto 0; */
+    /* }
+
+    .knowledge4 {
+        font-weight: bold;
+        font-size: 18px;
+        /* text-align: center; */
+        /* padding: 120px 0 40px 50px; */
+    /* } 
+
+    /* .knowledge5 {
+        line-height: 1.7;
+        padding: 0 150px 0 50px;
+        text-align: left;
+    } */ 
+
+
+    .creation1 {
+        color: #222222;
+        display: flex;
+    }
+
+    .creation2,.creation3{
+        width: 50%;
+    }
+
+    .creation3 {
+        background-color: #fafafa;
+        padding: auto 0;
+    }
+
+    .creation4 {
+        font-weight: bold;
+        font-size: 18px;
+        text-align: left;
+        padding: 120px 0 40px 50px;
+    }
+
+    .creation5 {
+        line-height: 1.7;
+        padding: 0 150px 0 50px;
+        text-align: left;
+    }
+
+
+    #News {
+        /* とにかくテキストだけを中央に */
+        text-align: center;
+    }
+
+    .News1 {
+        font-weight: bold;
+        font-size: 24px;
+        color: #ffd61a;
+        padding: 60px 0 30px 0;
+    }
+
+    .News2 {
+        font-size: 18px;
+        padding-bottom: 60px;
+    }
+
+
+    /* News画像群 */
+
+    .Newsrap {
+        font-size: 13px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .Newsdetail1 {
+        width: 300px;
+        transition: all 1s; /* すべてのプロパティに変化 */
+    }
+
+    .Newsdetail1:hover{
+        transform: scale(1.1,1.1); /* 全方向に 10% 大きくなる */
+    }
+
+    .Newsdetail3 {
+        padding: 30px 30px;
+    }
+
+    .Newsdetail4 {
+        line-height: 1.7;
+        white-space: nowrap;
+    }
+
+    /* 3つの写真の間の写真で間隔を設定 */
+    .Newsdetail5 {
+        width: 300px;
+        padding: 0 30px 0 24px;
+        transition: all 1s;
+    }
+
+    .Newsdetail5:hover{
+        transform: scale(1.1,1.1);
+    }
+
+    .Newsdetail7 {
+        padding: 30px 24px;
+    }
+
+    .Newsdetail8 {
+        line-height: 1.7;
+        white-space: nowrap;
+
+    }
+
+    .Newsdetail9 {
+        width: 300px;
+        transition: all 1s;
+    }
+
+    .Newsdetail9:hover{
+        transform: scale(1.1,1.1);
+    }
+
+    .Newsdetail11 {
+        padding: 30px 24px;
+    }
+
+    .Newsdetail12 {
+        line-height: 1.7;
+        white-space: nowrap;
+    }
+
+    /* .more {
+        color: #fafafa;
+        background-color: #ffd61a;
+        font-weight: bold;
+        font-size: 18px;
+        width: 300px;
+        height: 60px;
+        text-align: center;
+        display: flex;
+
+    } */
+
+    .morewrap{
+        background-color: #ffd61a;
+        width: 300px;
+        height: 60px;
+        margin: 60px auto 60px;
+        /* 下準備 */
+        position: relative;
+    }
+
+    .more{
+        color: #fafafa;
+        font-weight: bold;
+        font-size: 18px;
+        position: absolute;
+        /* 水平・垂直方向の中央揃え */ 
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        opacity: 1;
+        transition: all 1s;
+        /* text-align: center;
+        display: flex;
+        justify-content: center;  */
+        
+    }
+
+    .morewrap:hover{
+        background-color: #fafafa;
+    }
+
+    .more:hover{
+        color: #ffd61a;
+        opacity: 0.5;
+    }
+
+    .Access {
+        text-align: center;
+        color: #222222;
+        background-color: #fafafa;
+    }
+
+    .Access1 {
+        font-weight: bold;
+        font-size: 24px;
+        padding: 60px 0 30px 0;
+    }
+
+    .Access2 {
+        font-size: 18px;
+        padding-bottom: 60px;
+    }
+
+    .Acces_textbox{
+        padding: 60px 0 60px 0;
+    }
+
+    .Access3 {
+        display: grid; /* 行列を綺麗に整列させる */
+        text-align: left;
+        row-gap: 30px;
+        column-gap: 50px;
+        grid-template-columns: 100px 1fr; /* グリッドレイアウトの列幅を、左を 100px・右を残り全部（可変）にする */
+        padding: 0 0 0 400px;
+
+    }
+
+    .Access4 {
+        text-align: left;
+    }
+
+    .Access5 {
+        text-align: left;
+
+    }
+
+
+
+
+    .Contact {
+        color: #222222;
+        font-size: 16px;
+        text-align: center;
+    }
+
+
+    .Contact1 {
+        font-weight: bold;
+        font-size: 24px;
+        padding: 60px 0 30px 0;
+        opacity: 1;
+        transition: all 1s;
+    }
+
+    .Contact1:hover{
+        opacity: 0.5;
+        color: #ffd61a;
+        background-color: #eeecec;
+        /* padding: 10px 0 10px 0; */
+
+    }
+
+    .Contact2 {
+        font-size: 18px;
+        padding-bottom: 60px;
+    }
+
+    .Contact3 {
+        font-size: 18px;
+        padding-bottom: 30px;
+    }
+
+    .Contact4 {
+        font-size: 18px;
+        padding-bottom: 70px;
+    }
+
+
+    /* フォーム */
+    form {
+    border-top: 1px solid #bfbfbf;
+    padding-top: 16px;
+    }
+
+    .form-container {
+    width: 640px; /* タイトル240 + フォーム400 */
+    margin: 0 auto;
+    padding: 60px 0;
+    }
+
+    .form-title {
+        font-size: 20px;
+    margin-bottom: 40px;
+    }
+
+    .form-group {
+        display: grid;
+        grid-template-columns: 240px 400px;
+        align-items: center;
+        margin-bottom: 16px;
+        padding-bottom: 16px; /* 線との間に少し余白 */
+    border-bottom: 1px solid #bfbfbf; /* ここがグレーの罫線 */
+    }
+
+    .form-group label,
+    .form-group .label {
+    font-size: 16px;
+    line-height: 1.5;
+    }
+
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+    /* width: 328px; */
+    height: 36px;
+    border: 1px solid #bfbfbf;
+    padding: 4px 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+    }
+
+    /* textarea {
+    height: 100px;
+    resize: none;
+    } */
+
+    /* --- 志望動機の部分 --- */
+    .checkbox-group {
+        display: grid;
+        grid-template-columns: 240px 400px;
+        align-items: start;
+        padding-bottom: 16px;
+        border-bottom: 1px solid #bfbfbf;
+    }
+
+    .checkbox-group .label {
+        font-size: 16px;
+        margin-top: 18px;
+        line-height: 1.4;
+    }
+
+    .checkbox-group div {
+        display: flex;
+        flex-direction: column;
+        gap: 8px; /* 各チェックボックス間の縦間隔 */
+    }
+
+    .checkbox-group label {
+        display: flex;
+        align-items: center;
+        gap: 8px; /* チェックと文字の間隔 */
+        font-size: 14px;
+    }
+
+    .checkbox-group input[type="checkbox"] {
+        width: 18px;
+        height: 24px;
+        accent-color: #ffd61a; /* チェック色を黄色に（対応ブラウザで） */
+    }
+
+    .form-button {
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    button {
+        width: 300px;
+        height: 60px;
+        background: #ffd61a;
+        color: #fafafa;
+        border: none;
+        font-weight: bold;
+        font-size: 18px;
+        cursor: pointer;
+        transition: opacity 0.2s;
+    }
+
+    button:hover {
+        opacity: 0.8;
+    }
+
+    /* 右下にテキストバナーを配置 */
+    .floating-banner {
+        position: fixed;
+        top: 50%;
+        right: 0;
+        transform: translateY(-50%);
+        background-color: #ffd61a;
+        color: white;
+        padding: 12px 8px;
+        font-size: 16px;
+        width: 30px;         /* バナー幅 */
+        height: auto;        /* 高さを自動調整 */
+        writing-mode: vertical-rl; /* 縦書き */
+        border-radius: 8px 0 0 8px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+        display: flex;
+        align-items: center;     /* 縦方向中央揃え */
+        justify-content: center; /* 横方向中央揃え */
+        white-space: nowrap;     /* テキストが折り返さないように */
+    }
+
+    .floating-banner:hover {
+        transform: translateY(-50%) scale(1.05);
+        background: linear-gradient(180deg, #ffe0b3, #ffd480);
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+        cursor: pointer;
+    }
+
+    a {
+    color: inherit;       /* 親要素の文字色を引き継ぐ */
+    text-decoration: none; /* 下線を消す */
+    }
+
+    .floating-banner img {
+    width: 100%;  /* バナー内で画像の幅を100%にする */
+    height: auto; /* 画像の比率を保ちながら自動調整 */
+    }
+
+    footer {
+        background: #707070;
+        color: #fafafa;
+        text-align: center;
+        padding: 30px 0;
+        font-size: 16px;
+        margin-top: 140px;
+        margin-bottom: 20px;
+    }
+
