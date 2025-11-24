@@ -5,7 +5,7 @@
 - 仕様書に沿ってのサイト作成（フォームのみ少しアレンジ） & チーズ好み診断ゲーム
 
 ## ③アプリのデプロイURL
-
+https://kurapu-bit.github.io/kadai00_cheese/
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
 - 無し
